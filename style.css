@@ -208,3 +208,79 @@ footer p {
     object-fit: cover;
     border-radius: 8px;
 }
+/* Destinations Page */
+.destinations-page {
+    text-align: center;
+}
+
+.destinations-page #features {
+    align-items: stretch;
+}
+
+.destinations-page .feature {
+    justify-content: flex-start;
+}
+
+.destinations-page .feature h2 {
+    margin-bottom: 20px;
+}
+
+.destinations-page .feature p {
+    margin-top: 0;
+}
+/* Destinations Page Introduction */
+.destinations-page #welcome {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    column-gap: 30px;
+}
+
+.destinations-page #welcome h2 {
+    align-self: end;
+    margin-bottom: 15px;
+}
+
+.destinations-page #welcome p {
+    align-self: start;
+    margin-top: 0;
+}
+
+.destinations-page #welcome img {
+    height: 350px;
+}
+/* Align Destination Pictures */
+.destinations-page .feature img {
+    margin-top: auto;
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+/* Homepage Introduction */
+main:not(.destinations-page):not(.packing-page) #welcome h2 {
+    align-self: end;
+    margin-bottom: 15px;
+}
+
+main:not(.destinations-page):not(.packing-page) #welcome p {
+    align-self: start;
+    margin-top: 0;
+}
+/* Packing Guide Pictures */
+.packing-page #welcome img {
+    height: 350px;
+}
+
+.packing-page #features {
+    align-items: stretch;
+}
+
+.packing-page .feature {
+    justify-content: flex-start;
+}
+
+.packing-page .feature img {
+    margin-top: auto;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
