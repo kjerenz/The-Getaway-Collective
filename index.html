@@ -1,8 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-3KJFJ4RC2V"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Getaway Collective helps friends plan the ultimate girls' trip with vacation destinations, packing guides, travel tips, and fun activities.">
     <title>The Getaway Collective</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -60,6 +67,15 @@
     </div>
 
 </section>
+<section id="video">
+    <h2>Your Next Getaway Awaits!</h2>
+    <p>Picture yourself laying at the beach next to your best friends. Start planning that girls' trip now!</p>
+
+    <video controls width="600" preload="metadata" poster="beach-preview.jpg">
+        <source src="beach.MP4" type="video/mp4">
+        Your browser does not support the video element.
+    </video>
+</section>
 <section id="survey">
     <h2>Survey for the Girls!</h2>
 
@@ -90,7 +106,16 @@
         <input type="checkbox" id="relaxing" name="vacation" value="relaxing">
         <label for="relaxing">Relaxing</label>
 
-        <label for="comments">4. Any additional comments?</label>
+        <label for="budget">4. What is your budget per person?</label>
+	<select id="budget" name="budget">
+   	    <option value="">Select your budget</option>
+  	    <option value="under500">Under $500</option>
+  	    <option value="500-1000">$500 - $1,000</option>
+   	    <option value="1000-2000">$1,000 - $2,000</option>
+    	    <option value="over2000">Over $2,000</option>
+	</select>
+
+	<label for="comments">5. Any additional comments?</label>
         <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
 
         <input type="submit" value="Submit">

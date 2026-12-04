@@ -284,3 +284,120 @@ main:not(.destinations-page):not(.packing-page) #welcome p {
     height: 200px;
     object-fit: cover;
 }
+/* Things to Do Page */
+
+.activities-page #welcome img {
+    height: 350px;
+}
+
+.activities-page #features {
+    align-items: stretch;
+}
+
+.activities-page .feature {
+    justify-content: flex-start;
+}
+
+.activities-page .feature img {
+    margin-top: auto;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.activities-page #welcome {
+    text-align: center;
+}
+/* Destination Comparison Table */
+
+#comparison {
+    background-color: #FCEEEF;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+    overflow-x: auto;
+}
+
+#comparison h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #A65D6D;
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 25px;
+}
+
+th, td {
+    border: 1px solid #D9A5AD;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #F2D7D9;
+}
+
+/* Beach Video */
+
+#video {
+    background-color: #FCEEEF;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#video h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #A65D6D;
+    font-size: 28px;
+}
+
+#video video {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 25px auto 0;
+    border-radius: 10px;
+}
+
+/* Helpful Travel Tips */
+
+#travel-tips {
+    background-color: #FCEEEF;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#travel-tips h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #A65D6D;
+    font-size: 28px;
+}
+
+#travel-tips a {
+    color: #874858;
+    font-weight: bold;
+    text-decoration: underline;
+}
+#survey select {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #D9A5AD;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    color: #4A3B3B;
+    font-size: 16px;
+}
